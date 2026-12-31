@@ -9,7 +9,7 @@
 
 ## 🎬 Watch it
 
-https://github.com/user-attachments/assets/vidio.mp4
+<a href="https://youtube.com" target="_blank" rel="noopener noreferrer">▶ Watch on YouTube</a>
 
 ## 🌄 What you get
 
