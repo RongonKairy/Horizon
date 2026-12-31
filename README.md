@@ -9,7 +9,7 @@
 
 ## 🎬 Watch it
 
-[▶ Play the demo video](video.mp4)
+https://github.com/user-attachments/assets/vidio.mp4
 
 ## 🌄 What you get
 
