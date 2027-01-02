@@ -9,7 +9,7 @@
 
 ## 🎬 Watch it
 
-<a href="https://www.youtube.com/channel/UCsvDzUnjGGhoBUZziMV74eQ" target="_blank" rel="noopener noreferrer">▶ Watch on YouTube</a>
+<a href="https://youtu.be/z2cSKofJ6yQ?si=rM1WiRzq9KwLO9Rr" target="_blank" rel="noopener noreferrer">▶ Watch on YouTube</a>
 
 ## 🌄 What you get
 
